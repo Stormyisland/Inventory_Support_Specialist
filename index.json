@@ -1,0 +1,56 @@
+{
+  "jobTitle": "Inventory Support Specialist",
+  "department": "Supply Chain / Logistics",
+  "employmentType": "Full-Time",
+  "location": {
+    "city": "Any",
+    "state": "Any",
+    "remote": false,
+    "onsite": true
+  },
+  "responsibilities": [
+    "Monitor and maintain accurate inventory levels across multiple warehouse locations",
+    "Conduct regular cycle counts and reconcile discrepancies in the inventory system",
+    "Coordinate with procurement, sales, and warehouse teams to ensure stock availability",
+    "Generate inventory reports and analyze trends to prevent overstock or stockouts",
+    "Assist in implementing inventory control procedures and process improvements",
+    "Resolve system discrepancies between physical counts and ERP/WMS data",
+    "Support physical inventory audits and year-end counts",
+    "Identify slow-moving or obsolete stock and recommend action plans",
+    "Train warehouse staff on proper inventory handling and system usage",
+    "Troubleshoot inventory-related issues in the warehouse management system (WMS)"
+  ],
+  "qualifications": {
+    "education": "High school diploma or equivalent required; Associate's or Bachelor's degree in Business, Logistics, or Supply Chain preferred",
+    "experience": "1–3 years of experience in inventory control, warehouse operations, or supply chain support",
+    "skills": [
+      "Proficiency with inventory management software and ERP systems (e.g., SAP, Oracle, NetSuite, Fishbowl)",
+      "Advanced knowledge of Microsoft Excel (pivot tables, VLOOKUP, data analysis)",
+      "Strong attention to detail and analytical thinking",
+      "Excellent communication and teamwork abilities",
+      "Problem-solving mindset with ability to work under deadlines",
+      "Familiarity with barcode scanning and RFID technology",
+      "Basic understanding of FIFO, LIFO, and inventory valuation methods"
+    ]
+  },
+  "keyPerformanceIndicators": [
+    "Inventory accuracy rate (≥98%)",
+    "Cycle count completion rate",
+    "Discrepancy resolution time",
+    "Reduction in stockouts and excess inventory",
+    "System data entry error rate"
+  ],
+  "workEnvironment": "Warehouse and office setting; may require standing, walking, and lifting up to 25 lbs occasionally",
+  "salaryRange": {
+    "min": 40000,
+    "max": 60000,
+    "currency": "USD",
+    "period": "annual"
+  },
+  "benefits": [
+    "Health, dental, and vision insurance",
+    "401(k) with company match",
+    "Paid time off and holidays",
+    "Opportunities for certification (e.g., CPIM, CSCP)"
+  ]
+}
